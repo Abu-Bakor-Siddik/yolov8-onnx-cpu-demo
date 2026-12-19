@@ -1,0 +1,8 @@
+jupyter_env/
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.onnx
+*.mp4
