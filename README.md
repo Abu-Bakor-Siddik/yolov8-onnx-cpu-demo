@@ -234,7 +234,7 @@ YOLOv8, ONNX, and CPU-based object detection.
 **Course:** [Introduction to AI and AMD AI PC]  
 **Platform:** [AMD AI Academy]
 
-![Course Completion Certificate](certificates/Introduction to AI and AMD AI PC.png)
+![Course Completion Certificate](certificates/Introduction to AI & AMD AI PC.png)
 
 ## Author
 
