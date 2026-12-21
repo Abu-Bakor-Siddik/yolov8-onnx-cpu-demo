@@ -226,6 +226,16 @@ Through this project, I explored:
 - **ONNX Runtime** — Model inference engine.
 - **OpenCV** — Computer vision and webcam processing.
 
+## 📜 Certificate
+
+This project was developed while learning and exploring
+YOLOv8, ONNX, and CPU-based object detection.
+
+**Course:** [Introduction to AI and AMD AI PC]  
+**Platform:** [AMD AI Academy]
+
+![Course Completion Certificate](certificates/Introduction to AI and AMD AI PC.png)
+
 ## Author
 
 **Abu Bakor Siddik**
